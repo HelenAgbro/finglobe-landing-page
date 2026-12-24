@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinGlobe landing page</title>
+  <meta name="claude:search" content="Landing page for FinGlobe, a design concept for a multi-currency banking app. Visitors try a currency converter, watch animated app scenes, compare transfer costs and read common questions. White and deep purple, with rounded cards.">
+  <meta name="description" content="Open a multi-currency account, transfer money across borders and follow every payment. FinGlobe is a design concept.">
+  <link rel="icon" href="assets/logo-footer.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="hero">
+    <header class="nav wrap">
+      <a class="brand" href="#top"><img src="assets/logo-dark.svg" width="25" height="25" alt="">FinGlobe</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><i></i><i></i></button>
+      <div class="nav__menu" id="menu">
+        <nav aria-label="Main">
+          <a href="#features">About</a>
+          <a href="#compare">Compare</a>
+          <a href="#faq">Resources</a>
+          <a href="#contact">Contact us</a>
+        </nav>
+        <a class="button button--soft" href="#app">Get The App <img src="assets/icons/arrow.svg" width="24" height="24" alt=""></a>
+      </div>
+    </header>
+
+    <main id="main" class="hero__main wrap">
+      <div class="hero__text">
+        <h1>Seamless Global Banking with the Best Exchange Rates.</h1>
+        <p>Open a multi-currency account, transfer money across borders, and enjoy currency exchange insights—all in one powerful app.</p>
+        <a class="button" href="#converter">Send Money</a>
+      </div>
+
+      <div class="hero__visual" id="app">
+        <div class="hero__side">
+          <svg class="panel chart" viewBox="0 0 249.8 257.7" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Income 12,230 dollars, expenses 1,200 dollars">
+            <rect x="45" y="52.4" width="23.8" height="161.8" rx="6.7" fill="#f4f4f4"/><rect class="bar" x="45" y="107.9" width="23.8" height="106.3" rx="6.7" fill="#d9c1ff"/><rect class="bar bar--front" x="45" y="161.9" width="23.8" height="52.3" rx="6.7" fill="#7e3ffd"/><rect x="79.8" y="52.4" width="23.8" height="161.8" rx="6.7" fill="#f4f4f4"/><rect class="bar" x="79.8" y="75.3" width="23.8" height="138.9" rx="6.7" fill="#d9c1ff"/><rect class="bar bar--front" x="79.8" y="107.9" width="23.8" height="106.3" rx="6.7" fill="#7e3ffd"/><rect x="114.7" y="52.4" width="23.8" height="161.8" rx="6.7" fill="#f4f4f4"/><rect class="bar" x="114.7" y="123.9" width="23.8" height="90.3" rx="6.7" fill="#d9c1ff"/><rect class="bar bar--front" x="114.7" y="161.9" width="23.8" height="52.3" rx="6.7" fill="#7e3ffd"/><rect x="149.5" y="52.4" width="23.8" height="161.8" rx="6.7" fill="#f4f4f4"/><rect class="bar" x="149.5" y="90.0" width="23.8" height="124.2" rx="6.7" fill="#d9c1ff"/><rect class="bar bar--front" x="149.5" y="128.5" width="23.8" height="85.7" rx="6.7" fill="#7e3ffd"/><rect x="184.3" y="52.4" width="23.8" height="161.8" rx="6.7" fill="#f4f4f4"/><rect class="bar" x="184.3" y="107.9" width="23.8" height="106.3" rx="6.7" fill="#d9c1ff"/><rect class="bar bar--front" x="184.3" y="140.9" width="23.8" height="73.3" rx="6.7" fill="#7e3ffd"/>
+            <g font-size="8" fill="#696969"><rect x="20.2" y="21" width="6.7" height="6.7" rx="1.7" fill="#d9c1ff"/><text x="29" y="27.5">Income</text><rect x="72" y="21" width="6.7" height="6.7" rx="1.7" fill="#7e3ffd"/><text x="81" y="27.5">Expenses</text>
+            <text x="20" y="59">30K</text><text x="20" y="111">20K</text><text x="20" y="164">10K</text><text x="20" y="214">0</text></g>
+            <g font-size="9.5" font-weight="600"><text x="20.2" y="41">$12,230</text><text x="72" y="41">$1,200</text></g>
+          </svg>
+          <div class="panel qr">
+            <h2>Quick and Easy</h2>
+            <img src="assets/qr.svg" width="186" height="176" alt="Decorative QR code with the FinGlobe logo">
+            <p>Scan the QR code to send money</p>
+          </div>
+        </div>
+
+        <div class="converter-frame" id="converter">
+          <form class="converter" novalidate>
+            <output class="converter__rate" id="rate">1 USD = 0.7925 GBP</output>
+            <div class="converter__fields">
+              <div class="field">
+                <label for="amount">From</label>
+                <div class="field__box">
+                  <input id="amount" type="text" inputmode="decimal" autocomplete="off" maxlength="10" value="1000">
+                  <span class="currency"><i data-flag="USD"></i><select id="from" aria-label="Currency you send"><option value="USD" selected>USD</option><option value="GBP">GBP</option><option value="EUR">EUR</option><option value="CAD">CAD</option></select><img src="assets/icons/chevron.svg" width="21" height="21" alt=""></span>
+                </div>
+              </div>
+              <button class="converter__swap" type="button" aria-label="Swap currencies"><img src="assets/icons/swap-vertical.svg" width="50" height="50" alt=""></button>
+              <div class="field">
+                <span class="field__label" id="gets-label">Recipient gets</span>
+                <div class="field__box">
+                  <output id="gets" for="amount from to" aria-labelledby="gets-label" data-decimals="2">788.30</output>
+                  <span class="currency"><i data-flag="GBP"></i><select id="to" aria-label="Currency they receive"><option value="USD">USD</option><option value="GBP" selected>GBP</option><option value="EUR">EUR</option><option value="CAD">CAD</option></select><img src="assets/icons/chevron.svg" width="21" height="21" alt=""></span>
+                </div>
+              </div>
+            </div>
+            <dl>
+              <div><dt>Connected bank account (ACH) fee</dt><dd id="fee-bank">1.70 USD</dd></div>
+              <div><dt>Our fee</dt><dd id="fee-ours">3.60 USD</dd></div>
+              <div class="total"><dt>Total included fee</dt><dd id="fee-total">5.30 USD</dd></div>
+            </dl>
+            <button class="button button--wide" type="submit">Send Money</button>
+            <p class="converter__note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="sections">
+    <section class="wrap" id="features">
+      <div class="heading heading--center">
+        <h2>Take Control of Your Financial Future</h2>
+        <p>Take control of your money like never before. You can spend, save, and invest smarter—wherever life takes you.</p>
+      </div>
+      <ul class="features" data-scene="features">
+        <li class="feature">
+          <img src="assets/icons/scan.svg" width="56" height="56" alt="">
+          <h3>Manage your accounts</h3>
+          <p>Our app integrates seamlessly with your bank accounts, allowing you to access all your financial information in one place</p>
+        </li>
+        <li class="feature">
+          <img src="assets/icons/coins.svg" width="56" height="56" alt="">
+          <h3 class="purple">Multi-Currency Accounts</h3>
+          <p>Easily hold, manage, and switch between multiple currencies in one account. Enjoy instant currency conversions and no hidden fees.</p>
+        </li>
+        <li class="feature">
+          <img src="assets/icons/shield.svg" width="56" height="56" alt="">
+          <h3 class="purple">Secure &amp; Reliable</h3>
+          <p>Your funds and personal information are protected with bank-grade encryption and multi-layered security.</p>
+        </li>
+        <li class="feature">
+          <img src="assets/icons/chart-line.svg" width="56" height="56" alt="">
+          <h3>Smart Exchange Insights</h3>
+          <p>Get real-time currency exchange insights and make informed decisions when converting funds.</p>
+        </li>
+        <li class="feature">
+          <img src="assets/icons/globe.svg" width="56" height="56" alt="">
+          <h3>Borderless Transactions</h3>
+          <p>Send and receive money across borders quickly, securely, and at competitive rates.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="moments" aria-labelledby="moments-title">
+      <div class="moments__pin">
+        <div class="moments__head wrap">
+          <div class="heading">
+            <h2 id="moments-title">Watch Your Money Move</h2>
+            <p>Small moments from the app, from the first payment to the last split bill.</p>
+          </div>
+        </div>
+        <ul class="moments__row" tabindex="0" aria-label="App moments, scrolls sideways">
+          <li class="moment">
+            <div class="scene scene--photo" data-scene="notify" role="img" aria-label="A notification reads: Kofi sent you 250.00 EUR, just now">
+              <div class="stage">
+                <img class="scene__photo" src="assets/photo-cafe.jpg" width="1152" height="768" alt="" loading="lazy">
+                <div class="notice"><span class="avatar avatar--l">K</span><span><b data-type>Kofi sent you 250.00 EUR</b><small>Just now</small></span></div>
+              </div>
+            </div>
+            <h3>Know the second it lands</h3>
+            <p>A message appears when money arrives, with the name and the amount.</p>
+          </li>
+          <li class="moment">
+            <div class="scene scene--tiles" data-scene="tiles" role="img" aria-label="Balances in dollars, pounds, euros and Canadian dollars join into a total of 2,188.73 USD">
+              <div class="stage">
+                <div class="tile tile--usd"><span>$</span>1,000.00 USD</div>
+                <div class="tile tile--gbp"><span>£</span>400.00 GBP</div>
+                <div class="tile tile--eur"><span>€</span>300.00 EUR</div>
+                <div class="tile tile--cad"><span>C$</span>500.00 CAD</div>
+                <div class="total-balance"><small>Total balance</small><b>2,188.73 USD</b></div>
+              </div>
+            </div>
+            <h3>Every currency, one balance</h3>
+            <p>Hold dollars, pounds and euros apart, and still see what they add up to.</p>
+          </li>
+          <li class="moment">
+            <div class="scene scene--feed" data-scene="feed" role="img" aria-label="A list of recent activity moves past, newest first">
+              <div class="stage">
+                <div class="feed">
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/swap-white.svg" width="24" height="24" alt=""></span><span><b>You converted 200.00 USD</b><small>158.50 GBP added</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/check-white.svg" width="24" height="24" alt=""></span><span><b>Amara received 788.30 GBP</b><small>Your transfer is complete</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/dinner-white.svg" width="24" height="24" alt=""></span><span><b>Dinner split three ways</b><small>28.00 EUR each</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/group-white.svg" width="24" height="24" alt=""></span><span><b>Lena joined Lisbon trip</b><small>Shared wallet</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/swap-white.svg" width="24" height="24" alt=""></span><span><b>You converted 200.00 USD</b><small>158.50 GBP added</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/check-white.svg" width="24" height="24" alt=""></span><span><b>Amara received 788.30 GBP</b><small>Your transfer is complete</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/dinner-white.svg" width="24" height="24" alt=""></span><span><b>Dinner split three ways</b><small>28.00 EUR each</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/group-white.svg" width="24" height="24" alt=""></span><span><b>Lena joined Lisbon trip</b><small>Shared wallet</small></span></div>
+                  <div class="feed__row"><span class="badge badge--purple"><img src="assets/icons/swap-white.svg" width="24" height="24" alt=""></span><span><b>You converted 200.00 USD</b><small>158.50 GBP added</small></span></div>
+                </div>
+              </div>
+            </div>
+            <h3>A feed worth reading</h3>
+            <p>Transfers, conversions and shared bills in one list, newest first.</p>
+          </li>
+          <li class="moment">
+            <div class="scene scene--rate" data-scene="rate" role="img" aria-label="A rate line climbs to the target of 0.8000 and an alert appears">
+              <div class="stage">
+                <svg viewBox="0 0 480 360" fill="none"><path d="M0 168H480" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="6 8"/><path class="draw" pathLength="1" transform="translate(-2 166)" d="M2 134C42 130 62 84 102 90C142 96 152 146 192 140C237 133 242 48 287 52C322 55 332 84 357 70C387 53 382 2 414 2" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle class="dot" cx="412" cy="168" r="8" fill="#320053" stroke="#fff" stroke-width="4"/></svg>
+                <b class="target">Your target: 0.8000</b>
+                <div class="alert"><span class="badge"><img src="assets/icons/bell.svg" width="24" height="24" alt=""></span><span><b>1 USD is now 0.8000 GBP</b><small>Good time to send</small></span></div>
+              </div>
+            </div>
+            <h3>Wait for the right rate</h3>
+            <p>Pick the rate you want. The app tells you the moment it gets there.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="split wrap" id="tracking">
+      <div class="split__text">
+        <h2>Follow Every Transfer Until It Lands</h2>
+        <div class="split__body">
+          <p>See the moment your money leaves, the rate it was converted at, and the time it should arrive. There is no need to call anyone and ask where it is.</p>
+          <p>Share the tracking link and the person waiting for the money can follow it too, even without a FinGlobe account.</p>
+          <a class="textlink" href="#converter">Track a Transfer <img src="assets/icons/arrow.svg" width="24" height="24" alt=""></a>
+        </div>
+      </div>
+      <div class="visual visual--soft" data-scene="tracking">
+        <img class="shape shape--tracking" src="assets/shape-tracking.svg" alt="">
+        <div class="sheet transfer">
+          <div class="transfer__head">
+            <div><small>To Amara Okafor</small><strong class="swap-text"><span>Arrives by 10:15</span><span aria-hidden="true">Arrived at 10:15</span></strong></div>
+            <span class="pill swap-text"><span>On the way</span><span aria-hidden="true">Arrived</span></span>
+          </div>
+          <div class="transfer__amounts"><span><img src="assets/icons/flag-us.svg" width="21" height="21" alt="">1,000.00 USD</span><img src="assets/icons/swap-purple.svg" width="20" height="20" alt=""><span><img src="assets/icons/flag-gb.svg" width="21" height="21" alt="">788.30 GBP</span></div>
+          <ol>
+              <li class="step step--1"><span class="step__badge"><img src="assets/icons/check.svg" width="16" height="16" alt=""></span><span class="step__copy"><b>You sent 1,000.00 USD</b><small>Paid from your USD balance</small></span><time>09:41</time></li>
+              <li class="step step--2"><span class="step__badge"><img src="assets/icons/check.svg" width="16" height="16" alt=""></span><span class="step__copy"><b>Converted to GBP</b><small>1 USD = 0.7925 GBP, 5.30 USD fee</small></span><time>09:42</time></li>
+              <li class="step step--3"><span class="step__badge"><img src="assets/icons/plane.svg" width="16" height="16" alt=""></span><span class="step__copy"><b>On the way to the bank</b><small>Amara has been notified</small></span><time>09:43</time></li>
+              <li class="step step--4"><span class="step__badge"><img src="assets/icons/check.svg" width="16" height="16" alt=""></span><span class="step__copy"><b>Money received</b><small class="swap-text"><span>Expected today</span><span aria-hidden="true">In Amara's account</span></small></span><time>10:15</time></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="split split--visual-first wrap" id="card">
+      <div class="split__text">
+        <h2>Get a Globally Accepted Mastercard Debit Card</h2>
+        <div class="split__body">
+          <p>Unlock seamless spending and secure transactions with your Mastercard debit card, accepted in millions of locations worldwide. Whether you’re shopping online, traveling abroad, or making everyday purchases, enjoy instant access to your funds—anytime, anywhere.</p>
+          <p>Experience hassle-free global payments with a Mastercard debit card designed for financial freedom. Apply now and start spending smarter!</p>
+          <a class="textlink" href="#security">Discover Your Card <img src="assets/icons/arrow.svg" width="24" height="24" alt=""></a>
+        </div>
+      </div>
+      <div class="visual visual--photo" data-scene="cards">
+        <img class="visual__photo" src="assets/photo-shopping.jpg" width="1700" height="1135" alt="A man paying online with a bank card and a laptop" loading="lazy">
+        <div class="bankcards">
+            <div class="bankcard bankcard--dark bankcard--flip">
+              <div class="bankcard__inner">
+                <div class="bankcard__face">
+                  <div class="bankcard__top"><span class="bankcard__brand"><img src="assets/logo-white.svg" alt="">FinGlobe</span><img class="bankcard__tap" src="assets/contactless-light.svg" alt=""></div>
+                  <img class="bankcard__chip" src="assets/chip.svg" alt="">
+                  <img class="bankcard__number" src="assets/number-light.svg" alt="">
+                  <img class="bankcard__rings" src="assets/rings-white.svg" alt="">
+                </div>
+                <div class="bankcard__face bankcard__back" aria-hidden="true">
+                  <span class="bankcard__stripe"></span>
+                  <span class="bankcard__sign">***</span>
+                  <img class="bankcard__rings" src="assets/rings-white.svg" alt="">
+                </div>
+              </div>
+            </div>
+            <div class="bankcard bankcard--light bankcard--flip">
+              <div class="bankcard__inner">
+                <div class="bankcard__face">
+                  <div class="bankcard__top"><span class="bankcard__brand"><img src="assets/logo-purple.svg" alt="">FinGlobe</span><img class="bankcard__tap" src="assets/contactless-dark.svg" alt=""></div>
+                  <img class="bankcard__chip" src="assets/chip.svg" alt="">
+                  <img class="bankcard__number" src="assets/number-dark.svg" alt="">
+                  <img class="bankcard__rings" src="assets/rings-dark.svg" alt="">
+                </div>
+                <div class="bankcard__face bankcard__back" aria-hidden="true">
+                  <span class="bankcard__stripe"></span>
+                  <span class="bankcard__sign">***</span>
+                  <img class="bankcard__rings" src="assets/rings-dark.svg" alt="">
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="security">
+      <div class="heading heading--center">
+        <h2>Your Card Answers Only to You</h2>
+        <p>Lost your card in a taxi? Freeze it before you call anyone. These controls sit one tap from your balance.</p>
+      </div>
+      <ul class="controls">
+        <li class="control" data-scene="freeze">
+          <div class="preview is-frozen" id="freeze-preview">
+            <div class="freeze">
+            <div class="bankcard bankcard--dark">
+              <div class="bankcard__top"><span class="bankcard__brand"><img src="assets/logo-white.svg" alt="">FinGlobe</span><img class="bankcard__tap" src="assets/contactless-light.svg" alt=""></div>
+              <img class="bankcard__chip" src="assets/chip.svg" alt="">
+              <img class="bankcard__number" src="assets/number-light.svg" alt="">
+              <img class="bankcard__rings" src="assets/rings-white.svg" alt="">
+            </div>
+              <div class="freeze__frost"></div>
+              <span class="badge freeze__badge"><img src="assets/icons/snowflake.svg" width="30" height="30" alt=""></span>
+            </div>
+            <button class="switch" type="button" role="switch" aria-checked="true" id="freeze"><span>Card frozen</span><i></i></button>
+          </div>
+          <h3>Freeze your card</h3>
+          <p>Block new payments the second something feels wrong, then unfreeze when the card turns up.</p>
+        </li>
+        <li class="control" data-scene="limits">
+          <div class="preview">
+            <div class="limit">
+              <small>Spent this month</small>
+              <div><strong><span data-count="860">860</span> USD</strong><small>of 1,500 USD</small></div>
+              <div class="limit__bar"><i></i></div>
+            </div>
+            <div class="switches">
+              <button class="switch" type="button" role="switch" aria-checked="true" id="pay-online"><span>Online payments</span><i></i></button>
+              <button class="switch" type="button" role="switch" aria-checked="true" id="pay-contactless"><span>Contactless</span><i></i></button>
+              <button class="switch" type="button" role="switch" aria-checked="false" id="pay-cash"><span>Cash machines</span><i></i></button>
+            </div>
+          </div>
+          <h3>Set your own limits</h3>
+          <p>Choose a monthly limit and decide where the card works, from online shops to cash machines.</p>
+        </li>
+        <li class="control" data-scene="login">
+          <div class="preview login">
+            <span class="badge"><img src="assets/icons/laptop.svg" width="26" height="26" alt=""></span>
+            <strong aria-live="polite">Is this you signing in?</strong>
+            <small>Chrome on a Windows laptop<br>Lisbon, Portugal, 2 minutes ago</small>
+            <div class="login__actions"><button class="button button--soft" type="button" data-login="no">No, block it</button><button class="button" type="button" data-login="yes">Yes, it is me</button></div>
+          </div>
+          <h3>Approve every login</h3>
+          <p>A new device cannot open your account until you say yes on the phone you already use.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="split wrap" id="rates">
+      <div class="split__text">
+        <h2>Live Exchange Rates with Low Fees</h2>
+        <div class="split__body">
+          <p>Get the best value for your money with real-time currency conversion at competitive rates. Whether you're sending money abroad, making international purchases, or managing multiple currencies, enjoy fair pricing with minimal fees.</p>
+          <p>Take control of your global transactions with fair, transparent, and cost-effective currency exchange.</p>
+          <a class="textlink" href="#compare">Exchange Rate <img src="assets/icons/arrow.svg" width="24" height="24" alt=""></a>
+        </div>
+      </div>
+      <div class="visual visual--photo" data-scene="rates">
+        <img class="visual__photo" src="assets/photo-laptop.jpg" width="1700" height="1135" alt="A person in a suit working at a laptop" loading="lazy">
+        <svg class="ratecard" viewBox="0 0 480 380" role="img" aria-label="Exchange rate chart from January to June. 1 USD = 13.765 IDR" fill="none">
+          <rect width="480" height="380" rx="31.2" fill="#fff"/>
+          <g class="ratecard__labels" font-size="12.8" fill="#696969"><rect x="63.2" y="106.4" width="40" height="196" rx="12.8" fill="#fafafb"/><text x="83.2" y="330" text-anchor="middle">JAN</text><rect x="130" y="106.4" width="40" height="196" rx="12.8" fill="#fafafb"/><text x="150" y="330" text-anchor="middle">FEB</text><rect x="196.8" y="106.4" width="40" height="196" rx="12.8" fill="#fafafb"/><text x="216.8" y="330" text-anchor="middle">MAR</text><rect x="263.2" y="106.4" width="40" height="196" rx="12.8" fill="#f1f2f2"/><text x="283.2" y="330" text-anchor="middle">APR</text><rect x="329.6" y="106.4" width="40" height="196" rx="12.8" fill="#fafafb"/><text x="349.6" y="330" text-anchor="middle">MAY</text><rect x="396" y="106.4" width="40" height="196" rx="12.8" fill="#fafafb"/><text x="416" y="330" text-anchor="middle">JUN</text><text x="35.2" y="120">8</text><text x="35.2" y="165">6</text><text x="35.2" y="210">4</text><text x="35.2" y="254.5">2</text><text x="35.2" y="299">0</text><text x="35.2" y="58">Exchange Rate</text></g>
+          <text x="35.2" y="78" font-size="16" font-weight="600" fill="#000">1 USD = 13.765 IDR</text>
+          <rect x="336.5" y="56.5" width="122" height="41" rx="20.5" stroke="#d9d9d9"/><text x="354" y="81" font-size="12.8" fill="#696969">Year</text><path d="m428 74 5 5 5-5" stroke="#696969" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="draw" pathLength="1" transform="translate(55.600 157.200)" d="M5.2 27.528C5.2 27.528 37.209 56.483 59.027 54.229C86.285 51.413 87.765 3.309 115.097 2.022C147.565 .493 147.122 79.292 178.536 68.974C196.179 63.179 195.695 36.577 213.139 29.919C243.379 18.377 251.617 85.986 282.986 80.930C308.899 76.753 308.608 27.205 334.571 23.542C356.792 20.408 364.368 39.085 390 47.852" stroke="#7e3ffd" stroke-width="4" stroke-linecap="round"/>
+          <g class="tip"><rect x="371.2" y="140" width="48.8" height="22" rx="11" fill="#320053"/><path d="M391 161h9l-4.500 8z" fill="#320053"/><text x="395.6" y="154.6" font-size="10" text-anchor="middle" fill="#fff">$9.2</text><circle cx="395.6" cy="174.8" r="4.8" fill="#320053" stroke="#fff" stroke-width="1.6"/></g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="wrap" id="compare">
+      <div class="heading heading--center">
+        <h2>Know Exactly How Much Will Arrive</h2>
+        <p>A low fee can hide a poor exchange rate. Here is what happens to 1,000 USD sent to the United Kingdom three different ways.</p>
+      </div>
+      <div class="table" role="table" aria-label="Cost of sending 1,000 USD to the United Kingdom" data-scene="table">
+          <div class="row row--head" role="row"><div role="columnheader">Sent with</div><div role="columnheader">Fee</div><div role="columnheader">Exchange rate</div><div role="columnheader">Total cost</div><div role="columnheader">Recipient gets</div></div>
+          <div class="row row--ours" role="row">
+            <div role="cell" class="row__name"><span class="badge"><img src="assets/logo-white.svg" width="24" height="24" alt=""></span>FinGlobe</div>
+            <div role="cell" data-label="Fee">5.30 USD</div>
+            <div role="cell" data-label="Exchange rate">0.7925</div>
+            <div role="cell" data-label="Total cost" class="row__cost"><span class="row__bar" style="--w:10.3%"></span><span>4.20 GBP</span></div>
+            <div role="cell" data-label="Recipient gets" class="row__gets">788.30 GBP</div>
+          </div>
+          <div class="row row--cash" role="row">
+            <div role="cell" class="row__name"><span class="badge"><img src="assets/icons/swap-dark.svg" width="24" height="24" alt=""></span>Cash transfer service</div>
+            <div role="cell" data-label="Fee">12.00 USD</div>
+            <div role="cell" data-label="Exchange rate">0.7680</div>
+            <div role="cell" data-label="Total cost" class="row__cost"><span class="row__bar" style="--w:82.7%"></span><span>33.72 GBP</span></div>
+            <div role="cell" data-label="Recipient gets" class="row__gets">758.78 GBP</div>
+          </div>
+          <div class="row row--bank" role="row">
+            <div role="cell" class="row__name"><span class="badge"><img src="assets/icons/bank.svg" width="24" height="24" alt=""></span>Typical bank</div>
+            <div role="cell" data-label="Fee">25.00 USD</div>
+            <div role="cell" data-label="Exchange rate">0.7710</div>
+            <div role="cell" data-label="Total cost" class="row__cost"><span class="row__bar" style="--w:100.0%"></span><span>40.77 GBP</span></div>
+            <div role="cell" data-label="Recipient gets" class="row__gets">751.73 GBP</div>
+          </div>
+      </div>
+      <p class="footnote">Example figures for a design concept. Total cost is the fee plus the difference from a mid-market rate of 0.7925 GBP.</p>
+    </section>
+
+    <section class="split split--visual-first wrap" id="wallets">
+      <div class="split__text">
+        <h2>Share One Balance Across Countries</h2>
+        <div class="split__body">
+          <p>Open a wallet for a trip, a shared flat, or family in different places. Everyone adds money in their own currency and pays from the same balance.</p>
+          <p>Each payment shows who spent what, so nobody has to chase a friend for their part of dinner.</p>
+          <a class="textlink" href="#contact">Start a Shared Wallet <img src="assets/icons/arrow.svg" width="24" height="24" alt=""></a>
+        </div>
+      </div>
+      <div class="visual visual--deep" data-scene="wallet">
+        <img class="shape shape--wallet" src="assets/shape-wallet.svg" alt="">
+        <div class="sheet wallet">
+          <div class="wallet__head">
+            <div><small>Lisbon trip</small><strong><span data-count="2480" data-decimals="2">2,480.00</span> EUR</strong></div>
+            <div class="wallet__people" aria-hidden="true"><span class="avatar avatar--a">A</span><span class="avatar avatar--k">K</span><span class="avatar avatar--l">L</span></div>
+          </div>
+          <ul>
+              <li class="member member--a"><span class="avatar avatar--a">A</span><span><b>Amara</b><small>Added from GBP</small></span><b>900.00 EUR</b></li>
+              <li class="member member--k"><span class="avatar avatar--k">K</span><span><b>Kofi</b><small>Added from USD</small></span><b>860.00 EUR</b></li>
+              <li class="member member--l"><span class="avatar avatar--l">L</span><span><b>Lena</b><small>Added in EUR</small></span><b>720.00 EUR</b></li>
+          </ul>
+          <div class="wallet__bill"><span class="badge"><img src="assets/icons/dinner-dark.svg" width="22" height="22" alt=""></span><span><b>Dinner, 84.00 EUR</b><small>Split three ways</small></span><b>28.00 each</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap faq" id="faq">
+      <h2>Frequently asked questions</h2>
+      <div>
+        <details name="faq" open>
+          <summary>How do I open a multi-currency account?<span class="faq__icon" aria-hidden="true"></span></summary>
+          <p>Simply sign up, verify your identity, and start managing multiple currencies in one secure account.</p>
+        </details>
+        <details name="faq">
+          <summary>What are the fees for international transfers?<span class="faq__icon" aria-hidden="true"></span></summary>
+          <p>You see the full fee before you send. Sending 1,000 USD to the United Kingdom from a connected bank account costs 5.30 USD in total.</p>
+        </details>
+        <details name="faq">
+          <summary>Is my money secure?<span class="faq__icon" aria-hidden="true"></span></summary>
+          <p>Your funds and personal information are protected with bank-grade encryption. You can also freeze your card, set limits and approve every new login from your phone.</p>
+        </details>
+        <details name="faq">
+          <summary>Can I get a physical and virtual Mastercard debit card?<span class="faq__icon" aria-hidden="true"></span></summary>
+          <p>Yes. Use the virtual card online while the physical card is on its way to you. Both spend from the same balance.</p>
+        </details>
+        <details name="faq">
+          <summary>How long does it take for a transfer to be completed?<span class="faq__icon" aria-hidden="true"></span></summary>
+          <p>It depends on the currency and the receiving bank. The app shows an arrival time before you send, and you can follow each step until the money lands.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap" id="contact">
+      <div class="signup">
+        <img class="signup__left" src="assets/shape-cta-left.svg" alt="">
+        <img class="signup__right" src="assets/shape-cta-right.svg" alt="">
+        <div class="heading heading--center">
+          <h2>Stay Ahead of the Curve</h2>
+          <p>Get exclusive financial insights, investment tips, and real-time updates delivered to your inbox. No spam—just valuable insights to help you make smarter financial decisions!</p>
+        </div>
+        <form class="signup__form" novalidate>
+          <label class="sr" for="email">Your email</label>
+          <input id="email" type="email" autocomplete="email" placeholder="Enter your email">
+          <button class="button" type="submit">Subscribe Now</button>
+        </form>
+        <p class="signup__note" role="status"></p>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer wrap">
+    <div class="footer__main">
+      <div class="footer__about">
+        <a class="brand brand--big" href="#top"><img src="assets/logo-footer.svg" width="31" height="31" alt="">FinGlobe</a>
+        <p>We provide seamless multi-currency banking, secure international transfers, and smart financial tools to help professionals and businesses manage their money with ease.</p>
+        <ul class="social"><li><a href="#top" aria-label="Facebook"><img src="assets/icons/facebook.svg" width="24" height="24" alt=""></a></li><li><a href="#top" aria-label="Whatsapp"><img src="assets/icons/whatsapp.svg" width="24" height="24" alt=""></a></li><li><a href="#top" aria-label="Instagram"><img src="assets/icons/instagram.svg" width="24" height="24" alt=""></a></li><li><a href="#top" aria-label="Linkedin"><img src="assets/icons/linkedin.svg" width="24" height="24" alt=""></a></li></ul>
+      </div>
+      <nav aria-label="Company"><h2>Company</h2><a href="#features">About</a><a href="#features">Services</a><a href="#top">Privacy policy</a><a href="#top">Term &amp; Conditions</a></nav>
+      <nav aria-label="Features"><h2>Features</h2><a href="#features">Multi-Currency Accounts</a><a href="#tracking">International Transfers</a><a href="#rates">Smart Currency Exchange</a><a href="#card">Global Mastercard Debit Card</a></nav>
+      <nav aria-label="Support"><h2>Support</h2><a href="#faq">FAQ</a><a href="#contact">Contact Us</a></nav>
+    </div>
+    <p class="footer__legal">© 2026 FinGlobe. A design concept, not a real financial service.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
